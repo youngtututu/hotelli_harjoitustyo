@@ -299,6 +299,12 @@ void valikko ()
             case 3:
                 cout << "-----------------------------" << endl;
                 cout << "Avaan osion 'Yhteystiedot'" << endl;
+                cout << "........" << endl;
+                cout << "-----------------------------" << endl;
+                cout << "Hotelli 'Huvila'" << endl;
+                cout << "Osoite: Paperitehtaanraitti, 33250, Tampere" << endl;
+                cout << "Sähköposti: fedor.savchuk@hotmail.com" << endl;
+                cout << "Puhelin: +358 41 5701054" << endl;
                 cout << "-----------------------------" << endl;
                 cout << "Valitse 1, 2, 3 tai 0 siirtyäksesi valikon osioihin." << endl;
                 break;
